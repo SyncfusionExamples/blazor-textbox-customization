@@ -1,25 +1,53 @@
-# Blazor Textbox Customization
+# Blazor TextBox Customization
 
-This sample explains about how to customize the Syncfusion [Blazor TextBox](https://www.syncfusion.com/blazor-components/blazor-textbox) component.
+A comprehensive guide to customizing the [Blazor TextBox](https://www.syncfusion.com/blazor-components/blazor-textbox) component with validation, tooltips, and custom behaviors.
+
+## Overview
+
+This project showcases how to create sophisticated TextBox components in Blazor with advanced customization options. It includes a custom `CustomTextbox` component that encapsulates validation logic, data binding, and interactive features like tooltips and error messaging.
+
+### Features
+
+- **Custom TextBox Component** — Reusable wrapper around SfTextBox with built-in validation
+- **Real-Time Validation** — Data annotations with immediate error feedback
+- **Tooltip Integration** — Contextual validation messages displayed on hover
+- **Two-Way Data Binding** — Seamless integration with Blazor EditForm
+- **Multiline Support** — Configurable single-line and textarea modes
+- **Length Constraints** — Min/max length validation with HTML5 attributes
+- **Readonly Mode** — Display-only input state for non-editable scenarios
+- **Placeholder Customization** — User-friendly hint text configuration
+- **EditContext Cascading** — Full form-level validation awareness
 
 ## Prerequisites
 
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
 * [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
 * [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to run the project
+## Getting started
 
-1. Clone or download this repository to a location in your system.
-2. Open the solution file using the Visual Studio or Visual Studio code.
-3. Restore the NuGet packages by rebuilding the solution or run `dotnet restore`.
-4. Build the project to ensure there are no compilation errors.
-5. Run the project.
+### Clone the repository
 
-Optional CLI Commands:
+```bash
+git clone https://github.com/SyncfusionExamples/blazor-textbox-customization.git
+cd blazor-textbox-customization
+```
 
-```powershell
+### Run with Visual Studio
+
+1. Open the solution file using Visual Studio 2022 or later.
+2. Restore the NuGet packages by rebuilding the solution.
+3. Build the project to ensure there are no compilation errors.
+4. Run the project.
+
+### Run with .NET CLI
+
+```bash
+# Restore dependencies
 dotnet restore
-dotnet build
+
+# Run the project
+dotnet run
 ```
 
 ## References
