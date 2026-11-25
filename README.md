@@ -8,15 +8,15 @@ This project showcases how to create sophisticated TextBox components in Blazor 
 
 ### Features
 
-- **Custom TextBox Component** — Reusable wrapper around SfTextBox with built-in validation
-- **Real-Time Validation** — Data annotations with immediate error feedback
-- **Tooltip Integration** — Contextual validation messages displayed on hover
-- **Two-Way Data Binding** — Seamless integration with Blazor EditForm
-- **Multiline Support** — Configurable single-line and textarea modes
-- **Length Constraints** — Min/max length validation with HTML5 attributes
-- **Readonly Mode** — Display-only input state for non-editable scenarios
-- **Placeholder Customization** — User-friendly hint text configuration
-- **EditContext Cascading** — Full form-level validation awareness
+- **Custom TextBox Component** - Reusable wrapper around SfTextBox with built-in validation
+- **Real-Time Validation** - Data annotations with immediate error feedback
+- **Tooltip Integration** - Contextual validation messages displayed on hover
+- **Two-Way Data Binding** - Seamless integration with Blazor EditForm
+- **Multiline Support** - Configurable single-line and textarea modes
+- **Length Constraints** - Min/max length validation with HTML5 attributes
+- **Readonly Mode** - Display-only input state for non-editable scenarios
+- **Placeholder Customization** - User-friendly hint text configuration
+- **EditContext Cascading** - Full form-level validation awareness
 
 ## Prerequisites
 
