@@ -1,25 +1,61 @@
-# Blazor Textbox Customization
+# Blazor TextBox Customization
 
-This sample explains about how to customize the Syncfusion Blazor TextBox component.
+A comprehensive guide to customizing the [Blazor TextBox](https://www.syncfusion.com/blazor-components/blazor-textbox) component with validation, tooltips, and custom behaviors.
 
-**Reference link**: [https://blazor.syncfusion.com/documentation/textbox/how-to/create-custom-component-with-validation](https://blazor.syncfusion.com/documentation/textbox/how-to/create-custom-component-with-validation)
+## Overview
+
+This project showcases how to create sophisticated TextBox components in Blazor with advanced customization options. It includes a custom `CustomTextbox` component that encapsulates validation logic, data binding, and interactive features like tooltips and error messaging.
+
+### Features
+
+- **Custom TextBox Component** - Reusable wrapper around SfTextBox with built-in validation
+- **Real-Time Validation** - Data annotations with immediate error feedback
+- **Tooltip Integration** - Contextual validation messages displayed on hover
+- **Two-Way Data Binding** - Seamless integration with Blazor EditForm
+- **Multiline Support** - Configurable single-line and textarea modes
+- **Length Constraints** - Min/max length validation with HTML5 attributes
+- **Readonly Mode** - Display-only input state for non-editable scenarios
+- **Placeholder Customization** - User-friendly hint text configuration
+- **EditContext Cascading** - Full form-level validation awareness
 
 ## Prerequisites
 
-* Visual Studio 2022
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to run the project
+## Run with Visual Studio
+
+**Visual Studio 2026**:
 
 * Checkout this project to a location in your disk.
-* Open the solution file using the Visual Studio 2022.
-* Restore the NuGet packages by rebuilding the solution.
+* Open the project (`TextBoxCustomization.csproj`) file.
+* Restore the NuGet packages.
 * Run the project.
 
-## Blog reference
+**Visual Studio Code**:
 
-* [Blazor TextBox Customization - A Complete Guide](https://www.syncfusion.com/blogs/post/blazor-textbox-customization-a-complete-guide.aspx)
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `TextBoxCustomization.csproj` file is located.
+* Restore the project dependencies:
 
-## See also
+```bash
+dotnet restore
+```
 
-* [Online examples](https://blazor.syncfusion.com)
-* [Documentation](https://blazor.syncfusion.com/documentation/introduction/)
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## References
+
+**Blog reference** : https://www.syncfusion.com/blogs/post/blazor-textbox-customization-a-complete-guide
+
+**Documentation**: https://blazor.syncfusion.com/documentation/textbox/how-to/create-custom-component-with-validation
+
+**Online examples**: https://blazor.syncfusion.com/demos/textbox/forms-validation?theme=fluent2
